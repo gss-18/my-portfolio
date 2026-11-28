@@ -1,31 +1,27 @@
-import Particles from 'react-tsparticles';
+import Chat from "./Chat";
+import { links } from "../data/site";
 
 export default function Hero() {
   return (
-    <div className="relative h-screen flex items-center justify-center bg-black">
-      <Particles
-        id="tsparticles"
-        options={{
-          background: {
-            
-          },
-          particles: {
-            number: { value: 100 },
-            size: { value: 3 },
-            move: { speed: 1 },
-            color: { value: "#ffffff" },
-            line_linked: { color: "#ffffff" },
-          },
-        }}
-      />
-      <div className="absolute text-center text-white z-10">
-        <h1 className="text-5xl font-bold text-white animate-fadeIn">
-          Trivikram Gummaraj Shivakumar Sridevi
+    <header className="wrap hero" id="top">
+      <div>
+        <div className="badge"><i />Open to Applied AI &amp; Data Science roles</div>
+        <h1>
+          I build AI that <span className="hl">gets it right</span>, or tells you it can&apos;t.
         </h1>
-        <p className="text-xl text-gray-200 mt-4 animate-slideUp">
-          Aspiring Data Scientist & Full Stack Developer
+        <p className="sub">
+          Hi! I&apos;m Trivikram, a Data Scientist &amp; Applied AI Engineer at <b>Digital Starr Technologies</b>. I ship
+          RAG, agents and data pipelines to production, and the evals that prove they work.
         </p>
+        <div className="ctas">
+          <a className="btn y" href="#work">See my projects →</a>
+          <a className="btn" href={links.linkedin}>LinkedIn</a>
+        </div>
+        <a className="cert" href={links.cert}>
+          🏅 Microsoft Certified: Azure AI Apps &amp; Agents Developer <em>AI-103</em>
+        </a>
       </div>
-    </div>
+      <Chat />
+    </header>
   );
 }
