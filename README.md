@@ -1,6 +1,6 @@
 # my-portfolio
 
-Personal site of Trivikram Sridevi, Data Scientist & Applied AI Engineer. Live at [gsstrivikram.vercel.app](https://gsstrivikram.vercel.app).
+Personal site of Trivikram Sridevi, Data Scientist & Applied AI Engineer. Live at [trivikram.site](https://www.trivikram.site).
 
 ## Run it
 
